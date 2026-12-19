@@ -1,0 +1,199 @@
+* {
+    box-sizing: border-box;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4rem; /* evita que el menú fijo tape las secciones */
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: clip;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #1f2937;
+}
+
+/* ---------- Menú ---------- */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1rem;
+    padding: 0.75rem 1rem;
+    background-color: #ffffff;
+    border-bottom: 1px solid #d1d5db;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    padding: 0.4rem 0.6rem;
+    text-decoration: none;
+    color: #1f2937;
+    font-weight: 600;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    color: rgb(91, 131, 190);
+}
+
+.section-titulo {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #ffffff;
+    padding: 1.5rem 1rem;
+    background-color: rgb(91, 131, 190); 
+    background-image:
+        linear-gradient(rgba(40, 70, 120, 0.65), rgba(40, 70, 120, 0.65)),
+        url("img/camion-deivi.webp");
+    background-size: cover;
+    background-position: center;
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.titulo-flete {
+    text-align: center;
+    margin: 0 15px 0.5rem;
+    padding: 5px;
+    font-size: clamp(1.5rem, 6vw, 2.2rem);
+}
+
+.h2 {
+    margin: 0.4rem 0;
+    font-size: 1.2rem;
+}
+
+.wsp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1rem;
+    padding: 0.8rem 1.2rem;
+    background-color: #229a4e;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 10px;
+}
+
+.wsp::before {
+    content: "💬";
+    margin-right: 0.45rem;
+    font-size: 15px;
+}
+
+.service {
+    text-align: center;
+    margin: 1.5rem 1rem 1rem;
+}
+
+.servicios {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.flete-chico,
+.flete-economico,
+.flete-elec {
+    flex: 0 1 280px;
+    width: 100%;
+    max-width: 290px;
+    min-width: 0;
+    padding: 0.85rem 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+}
+
+.div-flete-chico,
+.div-flete-economico,
+.div-flete-elec {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.div-flete-chico img,
+.div-flete-economico img,
+.div-flete-elec img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+    flex-shrink: 0;
+    background-color: rgb(145, 178, 228);
+}
+
+.h3-flete-chico,
+.h3-flete-economico,
+.h3-flete-elec {
+    margin: 0;
+}
+
+.p1 {
+    margin-top: 0.4rem;
+}
+
+/* Foto opcional arriba de cada tarjeta 
+.foto-servicio {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 0.75rem;
+}
+*/
+
+
+.info {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.bloque {
+    padding: 2rem 0;
+    text-align: center;
+}
+
+.mapa-zonas {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 1rem auto 0;
+    border-radius: 10px;
+}
+
+.contacto a {
+    display: inline-block;
+    margin: 0.25rem 0.5rem;
+}
+
+@media (max-width: 600px) {
+    .flete-chico,
+    .flete-economico,
+    .flete-elec {
+        max-width: 100%;
+    }
+}
