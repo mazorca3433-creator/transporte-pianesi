@@ -57,8 +57,7 @@ nav a:focus-visible {
     padding: 1.5rem 1rem;
     background-color: rgb(91, 131, 190); 
     background-image:
-        linear-gradient(rgba(40, 70, 120, 0.65), rgba(40, 70, 120, 0.65)),
-        url("img/camion-deivi.webp");
+        linear-gradient(rgba(40, 70, 120, 0.65), rgba(40, 70, 120, 0.65)),;
     background-size: cover;
     background-position: center;
     min-height: 60vh;
