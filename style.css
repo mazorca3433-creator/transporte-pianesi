@@ -10,6 +10,21 @@ header {
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 4rem;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1rem;
+    padding: 0.75rem 1rem;
+    background-color: #ffffff;
+    border-bottom: 1px solid #d1d5db;
+}
+
+html {
+    scroll-behavior: smooth;
     scroll-padding-top: 4rem; /* evita que el menú fijo tape las secciones */
 }
 
@@ -55,18 +70,9 @@ nav a:focus-visible {
 .section-titulo {
     text-align: center;
     font-size: 1.2rem;
-    color: #ffffff;
+    background-color: rgb(91, 131, 190);
     padding: 1.5rem 1rem;
-    background-color: rgb(91, 131, 190); 
-    background-image:
-        linear-gradient(rgba(40, 70, 120, 0.65), rgba(40, 70, 120, 0.65)),;
-    background-size: cover;
-    background-position: center;
-    min-height: 60vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
+    color: #ffffff;
 }
 
 .titulo-flete {
